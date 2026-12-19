@@ -250,6 +250,88 @@ h2 small{display:block;font:500 calc(var(--u)*3.5)/1.3 var(--f-body);letter-spac
 .o3d img{display:block;width:100%;height:auto}
 .o3d figcaption{font:500 calc(var(--u)*2.4)/1 var(--f-mono);color:#CBD5E1;padding:calc(var(--u)*1.6) calc(var(--u)*2.4);background:#0B1F3A}
 @media (max-height:720px){.o3d img{max-height:24svh;object-fit:cover;object-position:50% 45%}.o3d figcaption{padding:calc(var(--u)*1) calc(var(--u)*2);font-size:calc(var(--u)*2.1)}}
+@media (min-width:1000px) and (orientation:landscape) and (min-height:560px){
+  :root{--W:100vw;--H:var(--vh);--u:min(calc(100vw/230),calc(var(--vh)/129.375))}
+  body{display:block}
+  .deck{width:100vw;height:var(--vh);border-radius:0;box-shadow:none}
+  .slide{padding:calc(var(--u)*10) max(calc(var(--u)*12),calc((100vw - calc(var(--u)*206))/2)) calc(var(--u)*15)}
+  .slide::before{font-size:calc(var(--u)*64);right:calc(var(--u)*2);top:calc(var(--u)*4);-webkit-text-stroke:calc(var(--u)*.25) var(--cl)}
+  .f{display:grid;grid-template-columns:1fr 1fr;column-gap:calc(var(--u)*10);row-gap:calc(var(--u)*3);align-content:center;justify-content:stretch}
+  .f>*{grid-column:1/-1;min-width:0}
+  .pg{left:max(calc(var(--u)*12),calc((100vw - calc(var(--u)*206))/2));right:max(calc(var(--u)*12),calc((100vw - calc(var(--u)*206))/2));top:calc(var(--u)*3.4)}
+  .pg button{height:calc(var(--u)*3.2)}.pg button::before{height:calc(var(--u)*.7)}
+  .ctl{bottom:calc(var(--u)*3);gap:calc(var(--u)*2.4)}
+  .ar{width:calc(var(--u)*8);height:calc(var(--u)*8)}.ar .ic{width:calc(var(--u)*3.8);height:calc(var(--u)*3.8)}
+  .dots button{height:calc(var(--u)*4.4);padding:0 calc(var(--u)*.6)}
+  .dots button::before{width:calc(var(--u)*1.5);height:calc(var(--u)*1.5)}.dots button.on::before{width:calc(var(--u)*4)}
+  .sa{width:calc(var(--u)*9);height:calc(var(--u)*9);margin-top:calc(var(--u)*-4.5);min-width:44px;min-height:44px}
+  .sa.prev{left:max(calc(var(--u)*3),calc((100vw - calc(var(--u)*206))/2 - calc(var(--u)*12)))}
+  .sa.next{left:auto;right:max(calc(var(--u)*3),calc((100vw - calc(var(--u)*206))/2 - calc(var(--u)*12)))}
+  body:has(.deck[data-theme="light"]) .sa{background:rgba(11,31,58,.07);color:#0B1F3A;border-color:rgba(11,31,58,.16)}
+  body:has(.deck[data-theme="light"]) .sa:hover{background:rgba(11,31,58,.14)}
+  .hint{right:max(calc(var(--u)*12),calc((100vw - calc(var(--u)*206))/2));bottom:calc(var(--u)*3.4);font-size:calc(var(--u)*2.6);padding:calc(var(--u)*1.9) calc(var(--u)*3)}
+  .btn{min-height:calc(var(--u)*10);font-size:calc(var(--u)*3.2)}.btn .ic{width:calc(var(--u)*3.8);height:calc(var(--u)*3.8)}
+  .btn.big{min-height:calc(var(--u)*12);font-size:calc(var(--u)*3.8)}
+  .cover .f{grid-template-columns:1.25fr 1fr;row-gap:calc(var(--u)*2.6)}
+  .cover .f>*{grid-column:1}
+  .cover .chips{grid-column:2;grid-row:1/span 5;align-self:center;gap:calc(var(--u)*3)}
+  .cover h1{font-size:calc(var(--u)*10);margin-top:calc(var(--u)*1)}
+  .cover .hl{font-size:calc(var(--u)*4.8)}
+  .cover .pitch{font-size:calc(var(--u)*3.5);max-width:calc(var(--u)*108)}
+  .chip{padding:calc(var(--u)*4.2) calc(var(--u)*4);gap:calc(var(--u)*2);border-radius:calc(var(--u)*3.6)}
+  .chip b{font-size:calc(var(--u)*6.4)}.chip span{font-size:calc(var(--u)*3)}
+  .chip.gold b .ic{width:calc(var(--u)*6);height:calc(var(--u)*6)}
+  .orbit{right:calc(var(--u)*-18);top:calc(var(--u)*-22);width:calc(var(--u)*66);height:calc(var(--u)*66);opacity:.3}
+  .slide[data-n="02"] .panel{grid-column:1;align-self:center;padding:calc(var(--u)*5)}
+  .slide[data-n="02"] .rad{grid-column:2;align-self:center}
+  .slide[data-n="02"] .f>.kick,.slide[data-n="02"] h2{grid-column:1/-1}
+  .slide[data-n="03"] .f{grid-template-columns:repeat(3,1fr);column-gap:calc(var(--u)*4)}
+  .slide[data-n="03"] .srow{grid-column:auto;padding:calc(var(--u)*4.4) calc(var(--u)*4) calc(var(--u)*5)}
+  .slide[data-n="03"] .srow .pt{font-size:calc(var(--u)*3.6)}
+  .slide[data-n="03"] .t2{height:calc(var(--u)*6)}
+  .slide[data-n="03"] .brow{margin-top:calc(var(--u)*3.4)}
+  .slide[data-n="03"] .foot50 b{font-size:calc(var(--u)*8.4)}
+  .slide[data-n="03"] .foot50{font-size:calc(var(--u)*3.5)}
+  .slide[data-n="03"] .srow .pt{flex-direction:column;align-items:flex-start;gap:calc(var(--u)*1.2)}
+  .slide[data-n="03"] .srow .pt em{text-align:left}
+  .slide[data-n="03"] .foot50{margin-top:calc(var(--u)*2)}
+  .slide[data-n="04"] .tl{gap:calc(var(--u)*2.6)}
+  .slide[data-n="04"] .tr{grid-template-columns:calc(var(--u)*11) 1fr calc(var(--u)*52);column-gap:calc(var(--u)*4)}
+  .slide[data-n="04"] .tr>div:not(.kn){display:grid;grid-template-columns:1fr calc(var(--u)*46);column-gap:calc(var(--u)*4);align-items:baseline}
+  .slide[data-n="04"] .tr h3{grid-column:1;font-size:calc(var(--u)*3.5)}
+  .slide[data-n="04"] .tr .co{grid-column:1}
+  .slide[data-n="04"] .tr .yr{grid-column:2;grid-row:1/span 2;align-self:center;margin-top:0}
+  .slide[data-n="04"] .tr .kn{display:flex;align-items:baseline;justify-content:flex-end;gap:calc(var(--u)*2)}
+  .slide[data-n="04"] .tr .kn span{margin-top:0;width:calc(var(--u)*26);text-align:left}
+  .slide[data-n="05"] .f{row-gap:calc(var(--u)*3.4)}
+  .slide[data-n="05"] .f>*{grid-column:1}
+  .slide[data-n="05"] .dia{grid-column:2;grid-row:1/span 4;align-self:center;max-height:calc(var(--u)*96)}
+  .slide[data-n="05"] .agents{font-size:calc(var(--u)*3.5)}
+  .vof .f{grid-template-columns:1fr 1.1fr;row-gap:calc(var(--u)*2.6)}
+  .vof .f>*{grid-column:1}
+  .vof .o3d{grid-column:2;grid-row:1/span 7;align-self:center}
+  .vof .o3d img{max-height:none;object-fit:initial}
+  .vof .o3d figcaption{font-size:calc(var(--u)*2.4);padding:calc(var(--u)*1.6) calc(var(--u)*2.4)}
+  .vof .vo{width:100%}
+  .sk .f{row-gap:calc(var(--u)*3.4)}
+  .sk .f>div[data-a]:not(.edu){grid-column:1}
+  .sk .edu{grid-column:2;grid-row:2/span 2;align-self:center;gap:calc(var(--u)*3)}
+  .sk .ec{padding:calc(var(--u)*3.4) calc(var(--u)*3.8);grid-template-columns:calc(var(--u)*18) 1fr}
+  .sk .cg{width:calc(var(--u)*18);height:calc(var(--u)*18)}
+  .sk .ec h3{font-size:calc(var(--u)*3.5)}.sk .ec p{font-size:calc(var(--u)*2.8)}
+  .sk .cloud li{font-size:calc(var(--u)*3);padding:calc(var(--u)*1.7) calc(var(--u)*2.7)}.sk .cloud.tl2 li{font-size:calc(var(--u)*2.8)}
+  .sk .lbl{font-size:calc(var(--u)*3)}
+  .ct .f{grid-template-columns:1.1fr 1fr;row-gap:calc(var(--u)*2.6)}
+  .ct .f>.kick,.ct h2,.ct .lead,.ct .loc{grid-column:1}
+  .ct h2{font-size:calc(var(--u)*8.4)}
+  .ct .lead{font-size:calc(var(--u)*4)}.ct .loc{font-size:calc(var(--u)*3.2)}
+  .ct .btn.big,.ct .addr,.ct .two,.ct .end{grid-column:2}
+  .ct .btn.big{grid-row:2}.ct .addr{grid-row:3}.ct .two{grid-row:4}.ct .end{grid-row:5}
+  .ct .loc{grid-row:4;align-self:center;text-align:left}
+  .ct .cp{grid-column:1/-1;grid-row:6;margin-top:calc(var(--u)*2)}
+}
+.od{display:none}
+@media (min-width:1000px) and (orientation:landscape) and (min-height:560px){.om{display:none}.od{display:inline}}
 </style>
 </head>
 <body>
@@ -296,7 +378,7 @@ h2 small{display:block;font:500 calc(var(--u)*3.5)/1.3 var(--f-body);letter-spac
       <li class="chip gold" data-a style="--d:.44s"><b><svg class="ic fl" aria-hidden="true"><use href="#i-star"/></svg>2024</b><span>DHL Rising Star Award</span></li>
     </ul>
   </div></div>
-  <div class="hint" id="hint" aria-hidden="true">Swipe <svg class="ic" aria-hidden="true"><use href="#i-arr"/></svg></div>
+  <div class="hint" id="hint" aria-hidden="true"><span class="om">Swipe</span><span class="od">Next</span> <svg class="ic" aria-hidden="true"><use href="#i-arr"/></svg></div>
 </section>
 
 <!-- S2 IMPACT -->
@@ -452,7 +534,7 @@ h2 small{display:block;font:500 calc(var(--u)*3.5)/1.3 var(--f-body);letter-spac
     </div>
     <p class="loc" data-a style="--d:.26s">Based in Seri Kembangan, Selangor.</p>
     <div class="end" data-a style="--d:.3s">
-      <button type="button" class="btn" id="back"><svg class="ic" aria-hidden="true"><use href="#i-l"/></svg>Swipe back to start</button>
+      <button type="button" class="btn" id="back"><svg class="ic" aria-hidden="true"><use href="#i-l"/></svg><span class="om">Swipe back to start</span><span class="od">Back to start</span></button>
       <button type="button" class="btn" id="replay"><svg class="ic" aria-hidden="true"><use href="#i-redo"/></svg>Replay</button>
     </div>
     <p class="cp">© 2026 Muhammad Hazim Hisyam Salehuddin</p>
@@ -493,6 +575,7 @@ h2 small{display:block;font:500 calc(var(--u)*3.5)/1.3 var(--f-body);letter-spac
   var prev=[d.getElementById('prev'),d.getElementById('sprev')],next=[d.getElementById('next'),d.getElementById('snext')];
   prev.forEach(function(b){b.addEventListener('click',function(){step(-1)})});
   next.forEach(function(b){b.addEventListener('click',function(){step(1)})});
+  var hn=d.getElementById('hint');if(hn){hn.style.cursor='pointer';hn.addEventListener('click',function(){step(1)})}
 
   /* tgt = slide we are travelling to, so fast repeated presses advance one slide each
      (cur only updates when the observer sees the new slide). Cleared after the scroll settles. */
@@ -612,10 +695,13 @@ h2 small{display:block;font:500 calc(var(--u)*3.5)/1.3 var(--f-body);letter-spac
       if(need>have+1&&need>0)f.style.transform='scale('+(have/need).toFixed(3)+')';
     });
   }
-  var rz;
+  /* remember the slide shown when resizing starts: the browser re-snaps/clamps scrollLeft to the new
+     width and the observer would otherwise report a different slide before we restore the position */
+  var rz,rzIdx=null;
   function onResize(){
+    if(rzIdx===null)rzIdx=cur;
     clearTimeout(rz);
-    rz=setTimeout(function(){fit();track.scrollTo({left:cur*track.clientWidth,behavior:'auto'})},120);
+    rz=setTimeout(function(){var i=rzIdx;rzIdx=null;fit();goTo(i,true)},120);
   }
   window.addEventListener('resize',onResize);
   window.addEventListener('orientationchange',onResize);
